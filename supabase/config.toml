@@ -1,0 +1,5 @@
+[functions.get-listings]
+verify_jwt = false
+
+[functions.get-routes]
+verify_jwt = false

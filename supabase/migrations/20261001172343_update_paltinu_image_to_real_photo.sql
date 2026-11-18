@@ -1,0 +1,1 @@
+UPDATE destinations SET image_url = '/paltinu-dam-aerial.jpg' WHERE slug = 'barajul-paltinu';
