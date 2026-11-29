@@ -29,6 +29,7 @@ export type Route =
   | { name: "sources" }
   | { name: "editorial-policy" }
   | { name: "affiliate-disclosure" }
+  | { name: "privacy-policy" }
   | { name: "blog" }
   | { name: "blog-article"; slug: string };
 
@@ -65,6 +66,7 @@ function parsePath(): Route {
     case "sources": return { name: "sources" };
     case "editorial-policy": return { name: "editorial-policy" };
     case "affiliate-disclosure": return { name: "affiliate-disclosure" };
+    case "privacy-policy": return { name: "privacy-policy" };
     case "blog": {
       if (parts[1]) return { name: "blog-article", slug: parts[1] };
       return { name: "blog" };
@@ -101,6 +103,7 @@ function rawPath(route: Route): string {
     case "sources": return "/sources";
     case "editorial-policy": return "/editorial-policy";
     case "affiliate-disclosure": return "/affiliate-disclosure";
+    case "privacy-policy": return "/privacy-policy";
     case "blog": return "/blog";
     case "blog-article": return `/blog/${route.slug}`;
   }

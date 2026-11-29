@@ -1,4 +1,4 @@
-import { Mountain, Mail, Sparkles, Share2, Rss, Video } from "lucide-react";
+import { Mountain, Sparkles } from "lucide-react";
 import { Link } from "../lib/router";
 import type { Route } from "../lib/router";
 
@@ -19,11 +19,10 @@ const FOOTER_LINKS: { section: string; links: { label: string; route: Route }[] 
     section: "Activities",
     links: [
       { label: "Hiking Routes", route: { name: "routes" } },
-      { label: "Cycling Routes", route: { name: "routes" } },
-      { label: "Ski Resorts", route: { name: "experiences" } },
-      { label: "Beaches", route: { name: "experiences" } },
-      { label: "Castles", route: { name: "experiences" } },
-      { label: "UNESCO Sites", route: { name: "experiences" } },
+      { label: "Ski Resorts", route: { name: "experiences", tab: "ski" } },
+      { label: "Beaches", route: { name: "experiences", tab: "beaches" } },
+      { label: "Castles", route: { name: "experiences", tab: "castles" } },
+      { label: "UNESCO Sites", route: { name: "experiences", tab: "unesco" } },
     ],
   },
   {
@@ -31,7 +30,7 @@ const FOOTER_LINKS: { section: string; links: { label: string; route: Route }[] 
     links: [
       { label: "Gastronomy", route: { name: "gastronomy" } },
       { label: "Marketplace", route: { name: "marketplace" } },
-      { label: "AI Itinerary", route: { name: "itinerary" } },
+      { label: "Trip Planner", route: { name: "itinerary" } },
       { label: "Travel Tools", route: { name: "tools" } },
     ],
   },
@@ -43,6 +42,7 @@ const FOOTER_LINKS: { section: string; links: { label: string; route: Route }[] 
       { label: "Sources", route: { name: "sources" } },
       { label: "Editorial Policy", route: { name: "editorial-policy" } },
       { label: "Affiliate Disclosure", route: { name: "affiliate-disclosure" } },
+      { label: "Privacy & Cookies", route: { name: "privacy-policy" } },
     ],
   },
 ];
@@ -69,14 +69,6 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
               An independent travel guide to Romania — from the Carpathians to the Black Sea.
             </p>
-            <div className="mt-5 flex items-center gap-3">
-              {[Share2, Rss, Video, Mail].map((Icon, i) => (
-                <a key={i} href="/" onClick={e => e.preventDefault()}
-                  className="grid h-9 w-9 place-items-center rounded-full border border-slate-700 text-slate-500 transition-colors hover:border-amber-500 hover:text-amber-400">
-                  <Icon className="h-4 w-4" />
-                </a>
-              ))}
-            </div>
             <div className="mt-6">
               <Link to={{ name: "itinerary" }}
                 className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition-colors">

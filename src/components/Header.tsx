@@ -29,7 +29,7 @@ const NAV_GROUPS: NavGroup[] = [
     icon: Mountain,
     items: [
       { label: "Hiking & Cycling", desc: "Trails for every level", route: { name: "routes" }, icon: Mountain },
-      { label: "AI Itinerary", desc: "Personalized trip planner", route: { name: "itinerary" }, icon: Sparkles },
+      { label: "Trip Planner", desc: "Personalized trip planner", route: { name: "itinerary" }, icon: Sparkles },
       { label: "Events", desc: "Festivals & cultural events", route: { name: "events" }, icon: ChevronRight },
     ],
   },

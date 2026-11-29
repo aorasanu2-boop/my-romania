@@ -112,7 +112,7 @@ export function ItineraryPage() {
         <div className="relative z-10 mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-1.5 text-sm font-medium text-blue-200 mb-6">
             <Sparkles className="h-4 w-4 text-blue-300" />
-            Smart trip planner
+            Smart Trip Planner
           </div>
           <h1 className="display text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
             {t("itinerary_title", lang)}

@@ -78,7 +78,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Respect the bears. Brown bears live in the forests around Brașov and are sometimes seen near the edge of the city. Keep your distance and never feed them.",
           "Try the local food. Order sarmale, a sour soup (ciorbă) and papanași for dessert.",
         ]},
-        { type: "paragraph", text: "Plan the rest of your trip with our [[Restaurants page|restaurants]], our [[Castles guide|experiences/castles]] and our free [[AI Itinerary planner|itinerary]]." },
+        { type: "paragraph", text: "Plan the rest of your trip with our [[Restaurants page|restaurants]], our [[Castles guide|experiences/castles]] and our free [[itinerary planner|itinerary]]." },
       ],
       ro: [
         { type: "heading", text: "De ce să vizitezi Brașov" },
@@ -112,7 +112,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Respectă urșii. Urșii bruni trăiesc în pădurile din jurul Brașovului și uneori sunt văzuți la marginea orașului. Păstrează distanța și nu-i hrăni niciodată.",
           "Încearcă mâncarea locală. Comandă sarmale, o ciorbă acră și papanași la desert.",
         ]},
-        { type: "paragraph", text: "Planifică restul călătoriei tale cu [[pagina de Restaurante|restaurants]], [[ghidul de Castele|experiences/castles]] și [[planificatorul nostru gratuit de Itinerarii AI|itinerary]]." },
+        { type: "paragraph", text: "Planifică restul călătoriei tale cu [[pagina de Restaurante|restaurants]], [[ghidul de Castele|experiences/castles]] și [[planificatorul nostru gratuit de itinerarii|itinerary]]." },
       ],
       de: [
         { type: "heading", text: "Warum Brașov besuchen" },
@@ -146,7 +146,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Respektiere die Bären. Braunbären leben in den Wäldern um Brașov und werden manchmal am Stadtrand gesehen. Halte Abstand und füttere sie nie.",
           "Probiere das lokale Essen. Bestelle Sarmale, eine saure Suppe (Ciorbă) und Papanași als Dessert.",
         ]},
-        { type: "paragraph", text: "Plane den Rest deiner Reise mit unserer [[Restaurants-Seite|restaurants]], unserem [[Burgen-Guide|experiences/castles]] und unserem kostenlosen [[KI-Reiseplaner|itinerary]]." },
+        { type: "paragraph", text: "Plane den Rest deiner Reise mit unserer [[Restaurants-Seite|restaurants]], unserem [[Burgen-Guide|experiences/castles]] und unserem kostenlosen [[Reiseplaner|itinerary]]." },
       ],
       fr: [
         { type: "heading", text: "Pourquoi visiter Brașov" },
@@ -180,7 +180,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Respectez les ours. Les ours bruns vivent dans les forêts autour de Brașov. Gardez vos distances et ne les nourrissez jamais.",
           "Essayez la cuisine locale. Commandez sarmale, une soupe aigre (ciorbă) et des papanași comme dessert.",
         ]},
-        { type: "paragraph", text: "Planifiez le reste de votre voyage avec notre [[page des Restaurants|restaurants]], notre [[guide des Châteaux|experiences/castles]] et notre [[planificateur gratuit d'itinéraires IA|itinerary]]." },
+        { type: "paragraph", text: "Planifiez le reste de votre voyage avec notre [[page des Restaurants|restaurants]], notre [[guide des Châteaux|experiences/castles]] et notre [[planificateur gratuit d’itinéraires|itinerary]]." },
       ],
     },
   },

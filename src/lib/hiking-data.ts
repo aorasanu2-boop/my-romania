@@ -8,8 +8,8 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Fagaras Ridge Trail", ro: "Creasta Făgărașului" },
     short_desc: { en: "Romania's most spectacular alpine ridge walk.", ro: "Cel mai spectaculos traseu alpin din România." },
     description: {
-      en: "The Făgăraș Ridge is the crown jewel of Romanian hiking. At over 2,500m for most of its length, this multi-day traverse offers breathtaking views over both Transylvania and Muntenia. The trail passes near Moldoveanu Peak at 2,544m — the highest point in Romania. The complete ridge traverse from Bâlea Lake to Victoria Pass typically takes 3–4 days with overnight stays at mountain refuges (Călțun, Negoiu, Barcaciu).",
-      ro: "Creasta Făgărașului este bijuteria coroanei drumeției românești. La peste 2.500m pe cea mai mare parte a lungimii sale, această traversare de mai multe zile oferă priveliști uluitoare asupra Transilvaniei și Munteniei. Traseul trece pe lângă Vârful Moldoveanu la 2.544m — cel mai înalt punct din România. Traversarea completă a creastei de la Lacul Bâlea la Pasul Victoria durează de obicei 3–4 zile cu cazare la refugiile montane (Călțun, Negoiu, Bârcaciu).",
+      en: "The Făgăraș Ridge is the crown jewel of Romanian hiking: a long alpine crest, mostly above 2,000m, with views over both Transylvania and Muntenia. The trail passes near Moldoveanu Peak at 2,544m — the highest point in Romania. Starting from Bâlea Lake, the ridge is usually hiked over several days, with nights in basic mountain refuges (such as Călțun) or in cabins below the ridge. Plan your exact itinerary and exit points with an up-to-date map.",
+      ro: "Creasta Făgărașului este bijuteria drumețiilor din România: o creastă alpină lungă, în mare parte peste 2.000m, cu priveliști asupra Transilvaniei și Munteniei. Traseul trece pe lângă Vârful Moldoveanu (2.544m), cel mai înalt punct din România. Pornind de la Lacul Bâlea, creasta se parcurge de obicei în mai multe zile, cu înnoptări în refugii montane sumare (de exemplu Călțun) sau la cabanele de sub creastă. Planificați itinerariul și punctele de coborâre cu o hartă actualizată.",
     },
     difficulty: "hard",
     distance_km: 72,
@@ -23,8 +23,8 @@ export const HIKING_ROUTES: HikingRoute[] = [
     approved: true,
     created_at: "2025-01-01T00:00:00Z",
     start_point: { en: "Bâlea Lake (2,034m)", ro: "Lacul Bâlea (2.034m)" },
-    end_point: { en: "Victoria Pass (1,235m)", ro: "Pasul Victoria (1.235m)" },
-    trail_marking: "Red triangle (main ridge markers)",
+    end_point: { en: "Varies by itinerary (several descent points from the ridge)", ro: "Variază în funcție de itinerariu (mai multe puncte de coborâre de pe creastă)" },
+    trail_marking: "Red stripe (main ridge)",
     max_altitude_m: 2544,
     season: { en: "July–September (snow-free window). The Transfăgărășan highway is typically open July–October.", ro: "Iulie–Septembrie (perioada fără zăpadă). Transfăgărășanul este deschis de obicei iulie–octombrie." },
     safety_info: {
@@ -39,8 +39,8 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Cetățile Ponorului Circuit", ro: "Cetățile Ponorului" },
     short_desc: { en: "Spectacular karst landscape with caves and sinkholes in Apuseni.", ro: "Peisaj karstic spectaculos cu peșteri și doline în Apuseni." },
     description: {
-      en: "One of the most dramatic karst landscapes in Europe, this circuit takes hikers through a sequence of karst depressions, the largest natural amphitheater in Romania (300m diameter, 150m walls), and impressive cave entrances carved by the Ponor stream. The trail passes through three circular depressions connected by tunnels and galleries.",
-      ro: "Unul dintre cele mai dramatice peisaje carstice din Europa, acest circuit duce drumeții printr-o secvență de depresiuni carstice, cel mai mare amfiteatru natural din România (300m diametru, pereți de 150m) și intrări impresionante de peșteri sculptate de pârâul Ponor.",
+      en: "One of the most dramatic karst landscapes in Europe, this circuit takes hikers through a sequence of karst depressions, huge sinkholes with limestone walls around 150m high, and impressive cave entrances carved by the Ponor stream. The trail passes through three circular depressions connected by tunnels and galleries.",
+      ro: "Unul dintre cele mai dramatice peisaje carstice din Europa, acest circuit îi poartă pe drumeți printr-o secvență de depresiuni carstice, doline uriașe cu pereți de calcar de circa 150m și intrări impresionante de peșteri sculptate de pârâul Ponor.",
     },
     difficulty: "moderate",
     distance_km: 14,
@@ -86,7 +86,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     created_at: "2025-01-03T00:00:00Z",
     start_point: { en: "Bușteni town center", ro: "Centrul localității Bușteni" },
     end_point: { en: "Bușteni town center (circuit)", ro: "Centrul localității Bușteni (circuit)" },
-    trail_marking: "Blue cross (Jepii Mici) then yellow triangle (plateau)",
+    trail_marking: "Signposted trails — check the markings on a current map",
     max_altitude_m: 2505,
     season: { en: "May–October. Cable car operates year-round weather permitting.", ro: "Mai–Octombrie. Telecabina funcționează tot anul în funcție de vreme." },
     safety_info: {
@@ -97,12 +97,12 @@ export const HIKING_ROUTES: HikingRoute[] = [
   {
     id: "r-retezat-gemenele",
     slug: "retezat-gemenele",
-    region: "oltenia",
+    region: "transylvania",
     name: { en: "Retezat Glacial Lakes Trail", ro: "Lacurile Glaciare din Retezat" },
     short_desc: { en: "Glacial lakes and alpine scenery in Retezat National Park.", ro: "Lacuri glaciare și peisaj alpin în Parcul Național Retezat." },
     description: {
-      en: "The Retezat National Park holds over 80 glacial lakes. This trail passes several of the most beautiful, including Gemenele and Zănoaga, set among dramatic granite peaks. The park is a UNESCO site and home to chamois, marmots, and golden eagles. Entry to the scientific reserve requires a permit from the park administration.",
-      ro: "Parcul Național Retezat găzduiește peste 80 de lacuri glaciare. Acest traseu trece pe lângă câteva dintre cele mai frumoase, inclusiv Gemenele și Zănoaga, printre vârfuri granitice dramatice.",
+      en: "The Retezat National Park holds over 80 glacial lakes set among dramatic granite peaks. This trail passes some of the most beautiful lakes in the park. Gemenele Lake lies inside a scientific reserve that is closed to tourists, so admire it only from the marked trails around it. The park is a UNESCO biosphere reserve and home to chamois, marmots and golden eagles.",
+      ro: "Parcul Național Retezat găzduiește peste 80 de lacuri glaciare, printre vârfuri granitice spectaculoase. Lacul Gemenele se află într-o rezervație științifică închisă turiștilor, așa că rămâneți doar pe traseele marcate din jur.",
     },
     difficulty: "moderate",
     distance_km: 22,
@@ -119,10 +119,10 @@ export const HIKING_ROUTES: HikingRoute[] = [
     end_point: { en: "Pietrele ranger station (circuit)", ro: "Garda Pietrele (circuit)" },
     trail_marking: "Blue triangle",
     max_altitude_m: 2509,
-    season: { en: "July–September. Park access permits required from the Retezat National Park administration.", ro: "Iulie–Septembrie. Permise de acces necesare de la administrația Parcului Național Retezat." },
+    season: { en: "July–September. A park visitor fee applies.", ro: "Iulie–Septembrie. Se aplică taxa de vizitare a parcului." },
     safety_info: {
-      en: "Permit required to enter the scientific reserve — purchase at the park entrance. Do not camp outside designated areas. Bears are present — hike in groups, make noise on narrow trails, and never approach cubs. No open fires allowed anywhere in the park.",
-      ro: "Permis necesar pentru a intra în rezervația științifică — cumpărați la intrarea în parc. Nu campați în afara zonelor desemnate. Ursii sunt prezenți — mergeți în grup, faceți zgomot pe traseele înguste și nu vă apropiați de pui. Focul deschis este interzis în tot parcul.",
+      en: "Do not enter the Gemenele scientific reserve — it is closed to tourists. Do not camp outside designated areas. Bears are present — hike in groups, make noise on narrow trails, and never approach cubs. No open fires allowed anywhere in the park.",
+      ro: "Nu intrați în rezervația științifică Gemenele — este închisă turiștilor. Nu campați în afara zonelor desemnate. Urșii sunt prezenți — mergeți în grup, faceți zgomot pe traseele înguste și nu vă apropiați de pui. Focul deschis este interzis în tot parcul.",
     },
   },
   {
@@ -132,7 +132,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Ceahlău — Toaca Peak", ro: "Ceahlău — Vârful Toaca" },
     short_desc: { en: "Sacred mountain of Romania with panoramic summit views.", ro: "Muntele sacru al României cu priveliști panoramice de pe vârf." },
     description: {
-      en: "Ceahlău Massif is considered the sacred mountain of Romania, linked to the Dacian god Zalmoxis. This trail starts from the Durău resort and climbs through dense forest to Toaca Peak (1,904m). The mountain has a unique pyramid-like shape visible from miles around. Twice a year (July and November), the sunset aligns perfectly behind the pyramid shape as seen from Durău.",
+      en: "Ceahlău Massif is considered the sacred mountain of Romania, linked to the Dacian god Zalmoxis. This trail starts from the Durău resort and climbs through dense forest to Toaca Peak (1,904m). Around 6 August, at sunrise, the mountain casts a pyramid-shaped shadow — a phenomenon many hikers climb to see.",
       ro: "Munții Ceahlău sunt considerați muntele sacru al României, legat de zeul dacic Zalmoxis. Traseul pornește din stațiunea Durău și urcă prin pădure densă spre Vârful Toaca (1.904m).",
     },
     difficulty: "moderate",
@@ -148,12 +148,12 @@ export const HIKING_ROUTES: HikingRoute[] = [
     created_at: "2025-01-05T00:00:00Z",
     start_point: { en: "Durău resort", ro: "Stațiunea Durău" },
     end_point: { en: "Durău resort (circuit)", ro: "Stațiunea Durău (circuit)" },
-    trail_marking: "Blue triangle (Durău–Toaca)",
+    trail_marking: "Signposted trail from Durău — check the markings on a current map",
     max_altitude_m: 1904,
     season: { en: "May–October. The Duruitoarea waterfall is most impressive in spring.", ro: "Mai–Octombrie. Cascada Duruitoarea este mai impresionantă primăvara." },
     safety_info: {
-      en: "The trail passes through dense forest — carry a trail map or GPS. Bears are present in the Ceahlău area; hike in groups. The final ascent to Toaca is steep and rocky — wear sturdy boots. The Dochia weather station at the summit can provide shelter in emergencies.",
-      ro: "Traseul trece prin pădure densă — purtați hartă sau GPS. Ursii sunt prezenți în zona Ceahlău; mergeți în grup. Urcarea finală spre Toaca este abruptă și stâncoasă — purtați bocanci rezistenți.",
+      en: "The trail passes through dense forest — carry a trail map or GPS. Bears are present in the Ceahlău area; hike in groups. The final ascent to Toaca is steep and rocky — wear sturdy boots. Dochia cabin, below the summit, can provide shelter.",
+      ro: "Traseul trece prin pădure densă — purtați hartă sau GPS. Urșii sunt prezenți în zona Ceahlău; mergeți în grup. Urcarea finală spre Toaca este abruptă și stâncoasă — purtați bocanci rezistenți.",
     },
   },
   {
@@ -184,7 +184,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     season: { en: "May–October. Cable car operates year-round weather permitting.", ro: "Mai–Octombrie. Telecabina funcționează tot anul în funcție de vreme." },
     safety_info: {
       en: "The forest section is steep and can be icy in early spring — use trekking poles. On the plateau, thunderstorms build quickly in summer afternoons; start before 8 AM. The cable car is a safe descent option if weather turns. Do not climb on the Babele or Sphinx formations — they are protected natural monuments.",
-      ro: "Secțiunea de pădure este abruptă și poate fi gheață primăvara devreme — folosiți bețe de trekking. Pe platou, furtunile se formează rapid după-amiaza vara; porniți înainte de ora 8. Telecabina este o opțiune sigură de coborâre dacă vremea se strică.",
+      ro: "Secțiunea de pădure este abruptă și poate fi înghețată primăvara devreme — folosiți bețe de trekking. Pe platou, furtunile se formează rapid după-amiaza vara; porniți înainte de ora 8. Telecabina este o opțiune sigură de coborâre dacă vremea se strică.",
     },
   },
   {
@@ -246,18 +246,18 @@ export const HIKING_ROUTES: HikingRoute[] = [
     season: { en: "May–October. The gorge is best in summer for shade. Avoid after heavy rain — flash flood risk.", ro: "Mai–Octombrie. Cheia este ideală vara pentru umbră. Evitați după ploi torențiale." },
     safety_info: {
       en: "Watch for falling rocks in spring and after heavy rain — wear a helmet in the narrowest sections. The gorge floor can flood rapidly. Do not leave the marked trail — the limestone walls are unstable off-route. Bears are active in the Piatra Craiului area; hike in groups.",
-      ro: "Atenție la pietre care cad primăvara și după ploi — purtați cască în secțiunile cele mai înguste. Fundul cheii se poate inunda rapid. Ursii sunt activi în zona Piatra Craiului; mergeți în grup.",
+      ro: "Atenție la pietre care cad primăvara și după ploi — purtați cască în secțiunile cele mai înguste. Fundul cheii se poate inunda rapid. Urșii sunt activi în zona Piatra Craiului; mergeți în grup.",
     },
   },
   {
     id: "r-poiana-pelegii-bucura",
     slug: "poiana-pelegii-bucura-lake",
-    region: "oltenia",
+    region: "transylvania",
     name: { en: "Poiana Pelegii–Bucura Lake", ro: "Poiana Pelegii–Lacul Bucura" },
     short_desc: { en: "Largest glacial lake in Romania in the Retezat National Park.", ro: "Cel mai mare lac glaciar din România în Parcul Național Retezat." },
     description: {
-      en: "This trail in the Retezat National Park leads to Bucura Lake, the largest glacial lake in Romania at 8.9 hectares. Starting from Poiana Pelegii, the route ascends through alpine meadows with views of the Retezat peaks. The area is part of a UNESCO site and home to chamois, marmots, and golden eagles. The trail is well-marked and passes several smaller glacial lakes along the way.",
-      ro: "Acest traseu din Parcul Național Retezat duce spre Lacul Bucura, cel mai mare lac glaciar din România cu 8,9 hectare. Zona face parte dintr-un sit UNESCO.",
+      en: "This trail in the Retezat National Park leads to Bucura Lake, the largest glacial lake in Romania at 8.9 hectares. Starting from Poiana Pelegii, the route ascends through alpine meadows with views of the Retezat peaks. The park is a UNESCO biosphere reserve and home to chamois, marmots, and golden eagles. The trail is well-marked and passes several smaller glacial lakes along the way.",
+      ro: "Acest traseu din Parcul Național Retezat duce spre Lacul Bucura, cel mai mare lac glaciar din România cu 8,9 hectare. Parcul este rezervație a biosferei UNESCO.",
     },
     difficulty: "moderate",
     distance_km: 10,
@@ -274,10 +274,10 @@ export const HIKING_ROUTES: HikingRoute[] = [
     end_point: { en: "Bucura Lake (2,048m)", ro: "Lacul Bucura (2.048m)" },
     trail_marking: "Blue triangle",
     max_altitude_m: 2048,
-    season: { en: "July–September. Park entry permit required. Check availability at the park administration office.", ro: "Iulie–Septembrie. Permis de intrare în parc necesar." },
+    season: { en: "July–September. A park visitor fee applies.", ro: "Iulie–Septembrie. Se aplică taxa de vizitare a parcului." },
     safety_info: {
-      en: "Permit required to enter the scientific reserve — purchase at the park entrance. Bears are present — hike in groups and store food in sealed containers. No camping outside designated areas. Weather changes rapidly above 2,000m; carry rain gear even on clear mornings.",
-      ro: "Permis necesar pentru a intra în rezervația științifică. Ursii sunt prezenți — mergeți în grup și depozitați mâncarea în containere sigilate. Vremea se schimbă rapid peste 2.000m.",
+      en: "A park visitor fee applies. Bears are present — hike in groups and store food in sealed containers. No camping outside designated areas. Weather changes rapidly above 2,000m; carry rain gear even on clear mornings.",
+      ro: "Se aplică taxa de vizitare a parcului. Urșii sunt prezenți — mergeți în grup și depozitați mâncarea în containere sigilate. Vremea se schimbă rapid peste 2.000m.",
     },
   },
   {
@@ -287,7 +287,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Durău–Toaca Peak", ro: "Durău–Vârful Toaca" },
     short_desc: { en: "Sacred mountain of Romania with panoramic summit views.", ro: "Muntele sacru al României cu priveliști panoramice de pe vârf." },
     description: {
-      en: "Ceahlău Massif is considered the sacred mountain of Romania, linked to the Dacian god Zalmoxis. This trail starts from the Durău resort and climbs through dense forest to the Toaca Peak (1,904m), the highest point of Ceahlău. Near the summit, the trail passes the Duruitoarea waterfall and the Dochia meteorological station. On clear days, the summit offers views stretching to the Carpathians in every direction. The mountain has a unique pyramid-like shape, and twice a year the sunset aligns perfectly behind it as seen from Durău.",
+      en: "Ceahlău Massif is considered the sacred mountain of Romania, linked to the Dacian god Zalmoxis. This trail starts from the Durău resort and climbs through dense forest to Toaca Peak (1,904m), one of the highest summits of Ceahlău (the highest is Ocolașul Mare, 1,907m). Depending on the path you choose, you can pass the Duruitoarea waterfall and Dochia cabin. On clear days, the summit offers wide views over the Eastern Carpathians. Around 6 August, at sunrise, the mountain casts a pyramid-shaped shadow.",
       ro: "Munții Ceahlău sunt considerați muntele sacru al României, legat de zeul dacic Zalmoxis. Traseul pornește din stațiunea Durău și urcă prin pădure densă spre Vârful Toaca (1.904m).",
     },
     difficulty: "hard",
@@ -303,12 +303,12 @@ export const HIKING_ROUTES: HikingRoute[] = [
     created_at: "2025-01-10T00:00:00Z",
     start_point: { en: "Durău resort", ro: "Stațiunea Durău" },
     end_point: { en: "Toaca Peak (1,904m)", ro: "Vârful Toaca (1.904m)" },
-    trail_marking: "Red cross (Durău–Dochia–Toaca)",
+    trail_marking: "Signposted trail via Dochia cabin — check the markings on a current map",
     max_altitude_m: 1904,
     season: { en: "May–October. The Duruitoarea waterfall is most impressive in spring snowmelt.", ro: "Mai–Octombrie. Cascada Duruitoarea este mai impresionantă primăvara la topirea zăpezii." },
     safety_info: {
-      en: "The trail is steep and long — start before 8 AM to allow time for return before dark. Bears are present in the Ceahlău area; hike in groups and make noise. The final section above Dochia is exposed to lightning — descend if thunder is heard. The Dochia weather station offers emergency shelter.",
-      ro: "Traseul este abrupt și lung — porniți înainte de ora 8 pentru a avea timp de întoarcere înainte de întuneric. Ursii sunt prezenți în zona Ceahlău; mergeți în grup și faceți zgomot.",
+      en: "The trail is steep and long — start before 8 AM to allow time for return before dark. Bears are present in the Ceahlău area; hike in groups and make noise. The final section above Dochia is exposed to lightning — descend if thunder is heard. Dochia cabin offers shelter.",
+      ro: "Traseul este abrupt și lung — porniți înainte de ora 8 pentru a avea timp de întoarcere înainte de întuneric. Urșii sunt prezenți în zona Ceahlău; mergeți în grup și faceți zgomot.",
     },
   },
   {
@@ -339,7 +339,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     season: { en: "May–October. Spring offers the best water flow in underground streams.", ro: "Mai–Octombrie. Primăvara oferă cel mai bun debit al pâraielor subterane." },
     safety_info: {
       en: "Bring a flashlight for the cave sections. Wear non-slip footwear — limestone is extremely slippery when wet. Do not enter cave galleries beyond the marked trail. The Apuseni area has many unmarked holes and depressions — stay on the trail. Bears are present but rarely encountered on this popular route.",
-      ro: "Aduceți lanternă pentru secțiunile de peșteră. Purtați încălțăminte antiderapantă. Nu intrați în galeriile de peșteră dincolo de traseul marcat. Zona Apuseni are multe găuri și depresiuni nemarkate — rămâneți pe traseu.",
+      ro: "Aduceți lanternă pentru secțiunile de peșteră. Purtați încălțăminte antiderapantă. Nu intrați în galeriile de peșteră dincolo de traseul marcat. Zona Apuseni are multe găuri și depresiuni nemarcate — rămâneți pe traseu.",
     },
   },
   {
@@ -349,12 +349,12 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Bușteni–Jepii Mici–Caraiman", ro: "Bușteni–Jepii Mici–Caraiman" },
     short_desc: { en: "Steep climb to the Caraiman Cross and dramatic Bucegi cliffs.", ro: "Urcare abruptă spre Crucea Caraiman și falezele dramatice Bucegi." },
     description: {
-      en: "This challenging trail starts from Bușteni and ascends via the Jepii Mici valley, a steep and scenic route through forest and alpine terrain. It reaches the Caraiman Peak (2,284m) where the Heroes Cross (Crucea Eroilor) stands — a 28m tall cross erected in 1928 on the cliff edge, visible from the entire Prahova Valley. The trail offers dramatic views of the vertical Caraiman walls. The climb is demanding with significant elevation gain over a short distance, suitable for experienced hikers.",
-      ro: "Acest traseu provocator pornește din Bușteni și urcă pe valea Jepii Mici, o rută abruptă și pitorească prin pădure și teren alpin. Ajunge la Vârful Caraiman (2.284m) unde se află Crucea Eroilor — o cruce de 28m înălțime ridicată în 1928.",
+      en: "This challenging trail starts from Bușteni and ascends via the Jepii Mici valley, a steep and scenic route through forest and alpine terrain. It reaches the Heroes' Cross (Crucea Eroilor) on the edge of the Caraiman plateau, near Caraiman Peak (2,384m). Completed in 1928, the cross is about 36m tall and can be seen from much of the Prahova Valley. The trail offers dramatic views of the vertical Caraiman walls. The climb is demanding with significant elevation gain over a short distance, suitable for experienced hikers.",
+      ro: "Acest traseu provocator pornește din Bușteni și urcă pe valea Jepii Mici, o rută abruptă și pitorească prin pădure și teren alpin. Ajunge la Crucea Eroilor, pe marginea platoului Caraiman, lângă Vârful Caraiman (2.384m). Finalizată în 1928, crucea are circa 36m înălțime și se vede din mare parte a Văii Prahovei.",
     },
     difficulty: "hard",
     distance_km: 7.5,
-    elevation_m: 2284,
+    elevation_m: 2291,
     duration_h: 5,
     start_lat: 45.4167,
     start_lng: 25.5333,
@@ -364,13 +364,13 @@ export const HIKING_ROUTES: HikingRoute[] = [
     approved: true,
     created_at: "2025-01-12T00:00:00Z",
     start_point: { en: "Bușteni town center", ro: "Centrul localității Bușteni" },
-    end_point: { en: "Caraiman Peak / Heroes Cross (2,284m)", ro: "Vârful Caraiman / Crucea Eroilor (2.284m)" },
-    trail_marking: "Red cross (Jepii Mici) then blue triangle (Caraiman)",
-    max_altitude_m: 2284,
+    end_point: { en: "Heroes' Cross, Caraiman (about 2,290m)", ro: "Crucea Eroilor, Caraiman (circa 2.290m)" },
+    trail_marking: "Signposted Jepii Mici trail — check the markings on a current map",
+    max_altitude_m: 2291,
     season: { en: "June–October. Avoid in winter — the Jepii Mici valley is avalanche-prone.", ro: "Iunie–Octombrie. Evitați iarna — valea Jepii Mici este predispusă la avalanșe." },
     safety_info: {
-      en: "The Jepii Mici valley is very steep — use trekking poles and take breaks. Do not approach the cliff edge at the Heroes Cross — the drop is 1,000m vertical and unfenced. Thunderstorms are deadly on the exposed summit; descend immediately if you hear thunder. The cable car from Bușteni to Babele is an alternative descent route.",
-      ro: "Valea Jepii Mici este foarte abruptă — folosiți bețe de trekking și faceți pauze. Nu vă apropiați de marginea falezei la Crucea Eroilor — prăpastia este de 1.000m verticală și neîngrădită.",
+      en: "The Jepii Mici valley is very steep — use trekking poles and take breaks. Do not approach the cliff edge at the Heroes' Cross — the drop is vertical and unfenced. Thunderstorms are deadly on the exposed summit; descend immediately if you hear thunder. The cable car from Bușteni to Babele is an alternative descent route.",
+      ro: "Valea Jepii Mici este foarte abruptă — folosiți bețe de trekking și faceți pauze. Nu vă apropiați de marginea falezei la Crucea Eroilor — prăpastia este verticală și neîngrădită.",
     },
   },
   {
@@ -380,7 +380,7 @@ export const HIKING_ROUTES: HikingRoute[] = [
     name: { en: "Negoiu Peak", ro: "Vârful Negoiu" },
     short_desc: { en: "Romania's second-highest peak, a demanding alpine ascent.", ro: "Al doilea vârf ca înălțime din România, o ascensiune alpină exigentă." },
     description: {
-      en: "At 2,535m, Negoiu is the second-highest peak in Romania after Moldoveanu. This demanding trail starts from the Bâlea Lake area and follows the ridge toward Negoiu, traversing the Șerbota Peak and the Călțun Lake. The final section involves exposed ridge walking with some light scrambling. The Călțun refuge (2,100m) is the highest mountain shelter in Romania. This route is for experienced hikers only and should not be attempted in bad weather or before July when snow may still cover the ridge. The views from the summit span the entire Făgăraș range.",
+      en: "At 2,535m, Negoiu is the second-highest peak in Romania after Moldoveanu. This demanding trail starts from the Bâlea Lake area and follows the ridge west toward Negoiu, passing Călțun Lake. The final section involves exposed ridge walking with some light scrambling. The basic Călțun refuge, near the lake, is the usual stop on the way. This route is for experienced hikers only and should not be attempted in bad weather or before July when snow may still cover the ridge. The views from the summit span the entire Făgăraș range.",
       ro: "La 2.535m, Negoiu este al doilea vârf ca înălțime din România după Moldoveanu. Acest traseu exigent pornește din zona Lacul Bâlea și urmează creasta spre Negoiu.",
     },
     difficulty: "expert",
@@ -396,12 +396,12 @@ export const HIKING_ROUTES: HikingRoute[] = [
     created_at: "2025-01-13T00:00:00Z",
     start_point: { en: "Bâlea Lake (2,034m)", ro: "Lacul Bâlea (2.034m)" },
     end_point: { en: "Negoiu Peak (2,535m)", ro: "Vârful Negoiu (2.535m)" },
-    trail_marking: "Red dot (main ridge) then blue triangle (Negoiu summit approach)",
+    trail_marking: "Red stripe (main ridge), then the signposted summit path",
     max_altitude_m: 2535,
     season: { en: "July–September only. Snow can persist on the ridge into July. Do not attempt before July or in bad weather.", ro: "Doar iulie–septembrie. Zăpada poate persista pe creastă până în iulie. Nu încercați înainte de iulie sau în vreme rea." },
     safety_info: {
-      en: "For experienced alpine hikers only. The final ridge section to Negoiu is exposed with light scrambling — a helmet and via ferrata lanyard are recommended. Do not attempt in fog, rain, or thunderstorms. The Călțun refuge (2,100m) is unmanned and basic — carry your own water and food. Register with Salvamont Făgăraș before departure. Turn back if weather deteriorates — there are no escape routes on the upper ridge.",
-      ro: "Doar pentru drumeții alpini experimentați. Secțiunea finală de creastă spre Negoiu este expusă cu scrambling ușor — cască și lonjă via ferrata recomandate. Nu încercați în ceață, ploaie sau trăsnete. Refugiul Călțun (2.100m) este fără personal — purtați apă și mâncare. Înregistrați-vă la Salvamont Făgăraș.",
+      en: "For experienced alpine hikers only. The final ridge section to Negoiu is exposed with light scrambling — a helmet and via ferrata lanyard are recommended. Do not attempt in fog, rain, or thunderstorms. The Călțun refuge is unmanned and basic — carry your own water and food. Register with Salvamont Făgăraș before departure. Turn back if weather deteriorates — there are no escape routes on the upper ridge.",
+      ro: "Doar pentru drumeții alpini experimentați. Secțiunea finală de creastă spre Negoiu este expusă cu scrambling ușor — cască și lonjă via ferrata recomandate. Nu încercați în ceață, ploaie sau trăsnete. Refugiul Călțun este fără personal — purtați apă și mâncare. Înregistrați-vă la Salvamont Făgăraș.",
     },
   },
 ];

@@ -172,7 +172,7 @@ export function AssistantPage() {
                 <Bot className="h-4 w-4 text-white" />
               </span>
               <div>
-                <p className="text-sm font-semibold text-ink-900">My Romania AI</p>
+                <p className="text-sm font-semibold text-ink-900">My Romania Assistant</p>
                 <p className="text-[11px] text-green-600">● online</p>
               </div>
             </div>

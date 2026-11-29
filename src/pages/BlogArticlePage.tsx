@@ -137,7 +137,7 @@ export function BlogArticlePage({ slug }: { slug: string }) {
               {lang === "ro" ? "Ghid de castele" : lang === "de" ? "Burgen-Guide" : lang === "fr" ? "Guide des châteaux" : "Castles Guide"}
             </Link>
             <Link to={{ name: "itinerary" }} className="rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:border-blue-500 hover:text-blue-600 transition-colors">
-              {lang === "ro" ? "Planificator itinerarii AI" : lang === "de" ? "KI-Reiseplaner" : lang === "fr" ? "Planificateur IA" : "AI Itinerary Planner"}
+              {lang === "ro" ? "Planificator de itinerarii" : lang === "de" ? "Reiseplaner" : lang === "fr" ? "Planificateur d'itinéraire" : "Itinerary Planner"}
             </Link>
             <Link to={{ name: "explore" }} className="rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:border-blue-500 hover:text-blue-600 transition-colors">
               {lang === "ro" ? "Toate destinațiile" : lang === "de" ? "Alle Ziele" : lang === "fr" ? "Toutes les destinations" : "All Destinations"}

@@ -16,7 +16,7 @@ type GalleryImage = { url: string; alt: string; caption: string };
 const SLUG_GALLERIES: Record<string, GalleryImage[]> = {
   "barajul-paltinu": [
     { url: "/paltinu-dam-aerial.jpg", alt: "Barajul Paltinu văzut de sus, pe râul Doftana, județul Prahova", caption: "Barajul Paltinu văzut de sus — baraj în arc de 108m pe râul Doftana (foto: Andrei Stroe, Wikimedia Commons, CC BY-SA)" },
-    { url: "/paltinu-dam-2022.jpg", alt: "Barajul Paltinu în 2022, lacul de acumulare și munții împăduriți", caption: "Lacul Paltinu și barajul în 2022 — apele verzi-albastre înconjurat de păduri (foto: Wikimedia Commons, CC BY-SA)" },
+    { url: "/paltinu-dam-2022.jpg", alt: "Barajul Paltinu în 2022, lacul de acumulare și munții împăduriți", caption: "Lacul Paltinu și barajul în 2022 — apele verzi-albastre, înconjurate de păduri (foto: Wikimedia Commons, CC BY-SA)" },
     { url: "/paltinu-dam-view.jpg", alt: "Barajul Paltinu și lacul de acumulare", caption: "Barajul Paltinu și lacul de acumulare din Valea Doftanei (foto: Wikimedia Commons, CC BY-SA)" },
     { url: "/paltinu-dam-leftbank.jpg", alt: "Barajul Paltinu văzut de pe malul stâng", caption: "Barajul Paltinu văzut de pe malul stâng al râului Doftana (foto: Wikimedia Commons, CC BY-SA)" },
     { url: "/paltinu-dam-autumn.jpg", alt: "Barajul Paltinu toamna, culori de toamnă pe lac", caption: "Barajul Paltinu toamna — culori aurii pe lacul de acumulare (foto: Wikimedia Commons, CC BY-SA)" },
@@ -138,7 +138,6 @@ export function DestinationPage({ slug }: { slug: string }) {
   const name = item ? tx((item as any).name, lang) : "";
   const description = item ? tx((item as any).description, lang) : "";
   const shortDesc = item ? (tx((item as any).short_desc, lang) || description.slice(0, 150)) : "";
-  const rating = item ? Number((item as any).rating ?? 0) : 0;
   const rawRegion = item ? ((item as any).region ?? "") : "";
   const region = rawRegion.charAt(0).toUpperCase() + rawRegion.slice(1);
   const hasLatLng = item && (item as any).latitude != null && (item as any).longitude != null;
@@ -174,7 +173,7 @@ export function DestinationPage({ slug }: { slug: string }) {
         geo,
       },
     };
-  }, [item, kind, name, shortDesc, description, rating, region, hasLatLng, slug]);
+  }, [item, kind, name, shortDesc, description, region, hasLatLng, slug]);
 
   usePageSEO(seoMetadata);
 
@@ -226,9 +225,7 @@ export function DestinationPage({ slug }: { slug: string }) {
 
             {SLUG_GALLERIES[slug] && <PhotoGallery images={SLUG_GALLERIES[slug]} name={name} />}
 
-            {kind !== "event" && kind !== "local_product" && (
-              <TourBookingSection query={name} lang={lang} slug={slug} />
-            )}
+            {kind === "destination" && <TourBookingSection slug={slug} name={name} lang={lang} />}
 
             <section aria-labelledby="related-places-heading" className="mt-8 border-t border-ink-200 pt-6">
               <h2 id="related-places-heading" className="text-xl font-semibold text-ink-900">Explore more places in Romania</h2>

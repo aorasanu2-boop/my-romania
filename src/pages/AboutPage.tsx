@@ -34,7 +34,7 @@ export function AboutPage() {
         <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
           <h2 className="display text-2xl font-bold text-slate-900 mb-4">What We Are</h2>
           <p className="text-slate-600 leading-relaxed">
-            My Romania is an independent, community-driven travel guide. We are not a government agency, tourism board, or official representative of Romania. We are a group of travelers, writers, and Romania enthusiasts who want to make it easier for people to explore this beautiful country.
+            My Romania is an independent travel guide. We are not a government agency, tourism board, or official representative of Romania. It is a project made by Romania enthusiasts who want to make it easier for people to explore this beautiful country.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
             Our guides cover destinations across all of Romania's historic regions — from the Carpathian Mountains and Transylvanian castles to the Danube Delta and the Black Sea coast. We also feature practical travel tools, hiking and cycling routes, and a marketplace for local products.
@@ -47,7 +47,7 @@ export function AboutPage() {
             { icon: Map, title: "Destination Guides", desc: "Detailed guides to castles, mountains, beaches, cities, and natural landmarks across Romania." },
             { icon: Mountain, title: "Outdoor Routes", desc: "Hiking and cycling routes with trail details, difficulty ratings, and safety information." },
             { icon: BookOpen, title: "Culture & Food", desc: "Articles on Romanian cuisine, wine regions, traditions, and cultural heritage." },
-            { icon: Sparkles, title: "Trip Planning", desc: "AI-assisted itinerary planning to help you build a personalized trip." },
+            { icon: Sparkles, title: "Trip Planning", desc: "A trip planner that suggests a day-by-day itinerary based on the regions and interests you choose." },
           ].map(({ icon: Icon, title, desc }) => (
             <div key={title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-50 mb-3">
@@ -65,7 +65,7 @@ export function AboutPage() {
           <ul className="space-y-3">
             {[
               "Accuracy: We strive to provide factual, well-sourced information. When we are unsure, we say so. See our Editorial Policy for details.",
-              "Independence: We are not affiliated with any government body, tourism board, or commercial partner. Our content is our own.",
+              "Independence: We are not affiliated with any government body or tourism board. We earn commission through GetYourGuide affiliate links (see our Affiliate Disclosure), but this never changes what we write.",
               "Transparency: We list our sources and clearly distinguish editorial content from partner-submitted listings.",
               "Community: Tourism partners can submit destinations and experiences, which are reviewed before publication.",
             ].map((item, i) => (

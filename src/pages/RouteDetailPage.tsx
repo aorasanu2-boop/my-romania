@@ -180,8 +180,8 @@ export function RouteDetailPage({ slug }: { slug: string }) {
           <div className="divide-y divide-slate-50">
             <InfoRow icon={<Compass className="h-4 w-4 text-emerald-600" />} label="Starting point" value={tx(route.start_point, lang)} />
             <InfoRow icon={<Flag className="h-4 w-4 text-emerald-600" />} label="Ending point" value={tx(route.end_point, lang)} />
-            <InfoRow icon={<Signpost className="h-4 w-4 text-emerald-600" />} label="Official trail marking" value={route.trail_marking} />
-            <InfoRow icon={<Ruler className="h-4 w-4 text-emerald-600" />} label="Verified distance" value={route.distance_km ? `${route.distance_km} km` : "–"} />
+            <InfoRow icon={<Signpost className="h-4 w-4 text-emerald-600" />} label="Trail marking (check locally)" value={route.trail_marking} />
+            <InfoRow icon={<Ruler className="h-4 w-4 text-emerald-600" />} label="Approximate distance" value={route.distance_km ? `${route.distance_km} km` : "–"} />
             <InfoRow icon={<Clock className="h-4 w-4 text-emerald-600" />} label="Estimated duration" value={route.duration_h ? `${route.duration_h} hours` : "–"} />
             <InfoRow icon={<Mountain className="h-4 w-4 text-emerald-600" />} label="Maximum altitude" value={route.max_altitude_m ? `${route.max_altitude_m} m` : "–"} />
             <InfoRow icon={<TrendingUp className="h-4 w-4 text-emerald-600" />} label="Difficulty" value={diff.label} />
@@ -251,7 +251,7 @@ export function RouteDetailPage({ slug }: { slug: string }) {
           </div>
         </div>
 
-        <TourBookingSection query={routeName} lang={lang} />
+        <TourBookingSection slug={slug} name={routeName} lang={lang} />
 
         <section className="mt-8 rounded-2xl border border-emerald-100 bg-emerald-50 p-6">
           <h2 className="text-lg font-semibold text-slate-900">More hiking in Romania</h2>

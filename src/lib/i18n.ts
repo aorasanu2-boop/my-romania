@@ -97,7 +97,7 @@ const T: Dict = {
   unesco: { ro: "UNESCO", en: "UNESCO", de: "UNESCO", fr: "UNESCO" },
   gastronomy_title: { ro: "Gastronomia Română", en: "Romanian Gastronomy", de: "Rumänische Gastronomie", fr: "Gastronomie Roumaine" },
   marketplace_title: { ro: "Produse Locale", en: "Local Marketplace", de: "Lokaler Markt", fr: "Marché Local" },
-  itinerary_title: { ro: "Generator Itinerariu AI", en: "AI Itinerary Generator", de: "KI-Reiseplaner", fr: "Générateur d'Itinéraire IA" },
+  itinerary_title: { ro: "Planificator de itinerariu", en: "Itinerary Planner", de: "Reiseplaner", fr: "Planificateur d'itinéraire" },
   ai_title: { ro: "Asistentul tău pentru România", en: "Your Romania Travel Assistant", de: "Dein Rumänien-Reiseassistent", fr: "Votre assistant de voyage en Roumanie" },
   ai_subtitle: { ro: "Recomandări locale pentru călătoria ta", en: "Local recommendations for your journey", de: "Lokale Empfehlungen für deine Reise", fr: "Recommandations locales pour votre voyage" },
   ai_greeting: { ro: "Bun venit! Întreabă-mă despre castele, munți, gastronomie, orașe sau evenimente din România.", en: "Welcome! Ask me about castles, mountains, food, cities, or events in Romania.", de: "Willkommen! Frag mich nach Burgen, Bergen, Essen, Städten oder Events in Rumänien.", fr: "Bienvenue ! Posez-moi vos questions sur les châteaux, montagnes, gastronomie, villes ou événements de Roumanie." },

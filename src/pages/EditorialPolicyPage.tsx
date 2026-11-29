@@ -22,7 +22,7 @@ const PRINCIPLES = [
   {
     icon: Shield,
     title: "Independence",
-    desc: "My Romania is not affiliated with any government agency, tourism board, or commercial partner. Editorial content is produced independently. Partner-submitted listings are clearly marked and reviewed before publication.",
+    desc: "My Romania is not affiliated with any government agency or tourism board. We take part in the GetYourGuide affiliate program, as explained in our Affiliate Disclosure; commissions do not influence our editorial content. Partner-submitted listings are clearly marked and reviewed before publication.",
   },
   {
     icon: AlertCircle,

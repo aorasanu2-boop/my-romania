@@ -29,6 +29,7 @@ import { ContactPage } from "./pages/ContactPage";
 import { SourcesPage } from "./pages/SourcesPage";
 import { EditorialPolicyPage } from "./pages/EditorialPolicyPage";
 import { AffiliateDisclosurePage } from "./pages/AffiliateDisclosurePage";
+import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { BlogListPage } from "./pages/BlogListPage";
 import { BlogArticlePage } from "./pages/BlogArticlePage";
 
@@ -62,6 +63,7 @@ function Router() {
       case "sources": return <SourcesPage />;
       case "editorial-policy": return <EditorialPolicyPage />;
       case "affiliate-disclosure": return <AffiliateDisclosurePage />;
+      case "privacy-policy": return <PrivacyPolicyPage />;
       case "blog": return <BlogListPage />;
       case "blog-article": return <BlogArticlePage slug={route.slug} />;
     }

@@ -50,7 +50,7 @@ const FEATURES = [
 ];
 
 const EDITORIAL_PICKS = [
-  { title: "Via Transilvanica", subtitle: { ro: "Traseu de 800km prin inima României", en: "800km trail through the heart of Romania", de: "800km Wanderweg durch das Herz Rumäniens", fr: "800km de sentier au cœur de la Roumanie" } as Record<Lang, string>, category: { ro: "Drumeții", en: "Hiking", de: "Wandern", fr: "Randonnée" } as Record<Lang, string>, img: "/images/bicaz-gorge.jpg", rating: 4.9, route: { name: "routes" as const }, badge: "Editor's Pick", badgeColor: "bg-amber-400 text-amber-900" },
+  { title: "Via Transilvanica", subtitle: { ro: "Traseu de aproximativ 1.400 km, de la Putna la Drobeta-Turnu Severin", en: "A trail of about 1,400 km, from Putna to Drobeta-Turnu Severin", de: "Ein Weg von rund 1.400 km, von Putna bis Drobeta-Turnu Severin", fr: "Un sentier d'environ 1 400 km, de Putna à Drobeta-Turnu Severin" } as Record<Lang, string>, category: { ro: "Drumeții", en: "Hiking", de: "Wandern", fr: "Randonnée" } as Record<Lang, string>, img: "/images/bicaz-gorge.jpg", rating: 4.9, route: { name: "routes" as const }, badge: "Editor's Pick", badgeColor: "bg-amber-400 text-amber-900" },
   { title: "Bisericile Pictate din Bucovina", subtitle: { ro: "Patrimoniu UNESCO · din 1993", en: "UNESCO World Heritage · since 1993", de: "UNESCO-Welterbe · seit 1993", fr: "Patrimoine UNESCO · depuis 1993" } as Record<Lang, string>, category: { ro: "Patrimoniu", en: "Heritage", de: "Kulturerbe", fr: "Patrimoine" } as Record<Lang, string>, img: "/images/voronet.jpg", rating: 4.8, route: { name: "experiences" as const, tab: "unesco" }, badge: "UNESCO", badgeColor: "bg-blue-500 text-white" },
   { title: "Predeal & Poiana Brașov", subtitle: { ro: "Stațiuni de schi · Munții Bucegi & Postăvaru", en: "Ski Resorts · Bucegi & Postavaru Mountains", de: "Skigebiete · Bucegi & Postavaru Berge", fr: "Stations de ski · monts Bucegi & Postavaru" } as Record<Lang, string>, category: { ro: "Sporturi de iarnă", en: "Winter Sports", de: "Wintersport", fr: "Sports d'hiver" } as Record<Lang, string>, img: "/images/predeal-ski.jpg", rating: 4.7, route: { name: "experiences" as const, tab: "ski" }, badge: "Top Resort", badgeColor: "bg-sky-500 text-white" },
   { title: "Delta Dunării", subtitle: { ro: "UNESCO · 300+ specii de păsări · a doua ca mărime din Europa", en: "UNESCO · 300+ bird species · Europe's second-largest delta", de: "UNESCO · 300+ Vogelarten · zweitgrößtes Delta Europas", fr: "UNESCO · 300+ espèces d'oiseaux · deuxième delta d'Europe" } as Record<Lang, string>, category: { ro: "Natură", en: "Nature", de: "Natur", fr: "Nature" } as Record<Lang, string>, img: "/images/danube-delta.jpg", rating: 5.0, route: { name: "destination" as const, slug: "danube-delta" }, badge: "Must Visit", badgeColor: "bg-emerald-500 text-white" },
@@ -73,8 +73,8 @@ const HOME_TEXT = {
   hidden_gems: { ro: "Bijuterii ascunse", en: "Hidden Gems", de: "Verborgene Juwelen", fr: "Joyaux cachés" } as Record<Lang, string>,
   discover_prahova: { ro: "Descoperă Prahova", en: "Discover Prahova", de: "Entdecke Prahova", fr: "Découvrir Prahova" } as Record<Lang, string>,
   prahova_sub: { ro: "Dincolo de aglomerata Vale a Prahovei, două destinații nealterate te așteaptă — un baraj de munte și o vale sălbatică.", en: "Beyond the busy Prahova Valley, two pristine destinations await — a mountain dam and a wild river valley.", de: "Jenseits des belebten Prahova-Tals warten zwei unberührte Ziele — ein Staudamm und ein wildes Flusstal.", fr: "Au-delà de la vallée animée de Prahova, deux destinations intactes vous attendent — un barrage de montagne et une vallée sauvage." } as Record<Lang, string>,
-  ai_title: { ro: "Călătoria ta perfectă în România, generată în câteva secunde", en: "Your Perfect Romania Trip, Generated in Seconds", de: "Deine perfekte Rumänienreise, in Sekunden generiert", fr: "Votre voyage parfait en Roumanie, généré en quelques secondes" } as Record<Lang, string>,
-  ai_desc: { ro: "Spune-ne interesele tale — munți, castele, vin, cultură — și câte zile ai. Planificatorul nostru îți sugerează un itinerariu personalizat.", en: "Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our planner suggests a personalized itinerary just for you.", de: "Sag uns deine Interessen — Berge, Burgen, Wein, Kultur — und wie viele Tage du hast. Unser Planer schlägt eine personalisierte Reiseroute vor.", fr: "Dites-nous vos centres d'intérêt — montagnes, châteaux, vin, culture — et combien de jours vous avez. Notre planificateur suggère un itinéraire personnalisé." } as Record<Lang, string>,
+  ai_title: { ro: "Planifică-ți călătoria în România", en: "Plan Your Romania Trip", de: "Plane deine Rumänienreise", fr: "Planifiez votre voyage en Roumanie" } as Record<Lang, string>,
+  ai_desc: { ro: "Spune-ne interesele tale — munți, castele, vin, cultură — și câte zile ai. Planificatorul îți propune un itinerariu zi cu zi.", en: "Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our planner suggests a day-by-day itinerary.", de: "Sag uns deine Interessen — Berge, Burgen, Wein, Kultur — und wie viele Tage du hast. Unser Planer schlägt eine Route Tag für Tag vor.", fr: "Dites-nous vos centres d'intérêt — montagnes, châteaux, vin, culture — et combien de jours vous avez. Notre planificateur propose un itinéraire jour par jour." } as Record<Lang, string>,
   ai_generate: { ro: "Generează itinerariu", en: "Generate My Itinerary", de: "Reiseroute erstellen", fr: "Générer l'itinéraire" } as Record<Lang, string>,
   sample_5day: { ro: "Exemplu itinerariu 5 zile", en: "Sample 5-Day Itinerary", de: "Beispiel 5-Tage-Reise", fr: "Exemple d'itinéraire 5 jours" } as Record<Lang, string>,
   regions_label: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string>,
@@ -176,11 +176,15 @@ export function HomePage() {
         <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black/30 backdrop-blur-md">
           <div className="mx-auto max-w-screen-xl px-6 sm:px-10 lg:px-16">
             <div className="flex items-center gap-8 py-4 overflow-x-auto no-scrollbar">
-              <StatBadge n={totalListings > 0 ? `${totalListings}+` : "500+"} label={L(HOME_TEXT.destinations)} />
+              <StatBadge n={totalListings > 0 ? `${totalListings}+` : "40+"} label={L(HOME_TEXT.destinations)} />
               <div className="h-8 w-px bg-white/20 shrink-0" />
               <StatBadge n="8" label={L(HOME_TEXT.historic_regions)} />
               <div className="h-8 w-px bg-white/20 shrink-0" />
               <StatBadge n="10" label={L(HOME_TEXT.unesco_sites)} />
+              <div className="h-8 w-px bg-white/20 shrink-0" />
+              <StatBadge n="13" label={L(HOME_TEXT.hiking_trails)} />
+              <div className="h-8 w-px bg-white/20 shrink-0 hidden sm:block" />
+              <StatBadge n="10" label={L(HOME_TEXT.ski_resorts)} />
             </div>
           </div>
         </div>
@@ -285,8 +289,8 @@ export function HomePage() {
                   </div>
                   <h3 className="display text-2xl font-bold text-white tracking-tight">{d.name}</h3>
                   <p className="mt-2 text-sm text-white/80 line-clamp-2 leading-relaxed">{L(d.desc)}</p>
-                  <div className="mt-3 flex items-center justify-end">
-                    <span className="flex items-center gap-1 text-xs font-semibold text-emerald-300 group-hover:text-emerald-200">
+                  <div className="mt-3 flex items-center gap-2">
+                    <span className="ml-auto flex items-center gap-1 text-xs font-semibold text-emerald-300 group-hover:text-emerald-200">
                       {L(HOME_TEXT.explore_label)} <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </span>
                   </div>
@@ -308,7 +312,7 @@ export function HomePage() {
           <div className="relative z-10 grid gap-8 lg:grid-cols-2 items-center">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3 py-1.5 text-xs font-medium text-blue-300 mb-5">
-                <Sparkles className="h-3.5 w-3.5" /> Smart trip planner
+                <Sparkles className="h-3.5 w-3.5" /> Trip planner
               </div>
               <h2 className="display text-3xl font-bold text-white tracking-tight sm:text-4xl">
                 {L(HOME_TEXT.ai_title)}
@@ -375,9 +379,9 @@ export function HomePage() {
       <section className="mx-auto max-w-screen-xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-6 sm:grid-cols-3">
           {[
-            { icon: Globe, title: { ro: "10 Situri UNESCO", en: "10 UNESCO Sites", de: "10 UNESCO-Stätten", fr: "10 Sites UNESCO" } as Record<Lang, string>, desc: { ro: "Locuri din patrimoniul mondial — peisaje și culturi diverse", en: "World Heritage sites across diverse landscapes and cultures", de: "Welterbe-Stätten in vielfältigen Landschaften und Kulturen", fr: "Sites du patrimoine mondial dans des paysages et cultures divers" } as Record<Lang, string>, year: { ro: "Patrimoniu", en: "Heritage", de: "Kulturerbe", fr: "Patrimoine" } as Record<Lang, string> },
-            { icon: Mountain, title: { ro: "Munții Carpați", en: "Carpathian Mountains", de: "Karpaten", fr: "Monts Carpates" } as Record<Lang, string>, desc: { ro: "Cel mai mare lanț muntos din România", en: "The largest mountain range in Romania", de: "Das größte Gebirge Rumäniens", fr: "La plus grande chaîne de montagnes de Roumanie" } as Record<Lang, string>, year: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string> },
-            { icon: Users, title: { ro: "Turism în creștere", en: "Growing Tourism", de: "Wachsender Tourismus", fr: "Tourisme en croissance" } as Record<Lang, string>, desc: { ro: "Destinații din ce în ce mai căutate de călătorii internaționali", en: "An increasingly sought-after destination for international travelers", de: "Ein zunehmend beliebtes Ziel für internationale Reisende", fr: "Une destination de plus en plus prisée des voyageurs internationaux" } as Record<Lang, string>, year: { ro: "Tendință", en: "Trend", de: "Trend", fr: "Tendance" } as Record<Lang, string> },
+            { icon: Globe, title: { ro: "10 Situri UNESCO", en: "10 UNESCO Sites", de: "10 UNESCO-Stätten", fr: "10 Sites UNESCO" } as Record<Lang, string>, desc: { ro: "Locuri din patrimoniul mondial peisaje și culturi diverse", en: "World Heritage sites across diverse landscapes and cultures", de: "Welterbe-Stätten in vielfältigen Landschaften und Kulturen", fr: "Sites du patrimoine mondial dans des paysages et cultures divers" } as Record<Lang, string>, year: { ro: "Patrimoniu", en: "Heritage", de: "Kulturerbe", fr: "Patrimoine" } as Record<Lang, string> },
+            { icon: Mountain, title: { ro: "Munții Carpați", en: "Carpathian Mountains", de: "Karpaten", fr: "Monts Carpates" } as Record<Lang, string>, desc: { ro: "Arcul Carpaților traversează România, de la Maramureș până la Porțile de Fier", en: "The Carpathian arc runs across Romania, from Maramureș to the Iron Gates", de: "Der Karpatenbogen zieht sich durch Rumänien, von der Maramuresch bis zum Eisernen Tor", fr: "L'arc des Carpates traverse la Roumanie, du Maramureș aux Portes de Fer" } as Record<Lang, string>, year: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string> },
+            { icon: Users, title: { ro: "Opt regiuni istorice", en: "Eight Historic Regions", de: "Acht historische Regionen", fr: "Huit régions historiques" } as Record<Lang, string>, desc: { ro: "De la Transilvania și Bucovina până la Dobrogea și Delta Dunării", en: "From Transylvania and Bucovina to Dobrogea and the Danube Delta", de: "Von Siebenbürgen und der Bukowina bis zur Dobrudscha und dem Donaudelta", fr: "De la Transylvanie et la Bucovine à la Dobroudja et au delta du Danube" } as Record<Lang, string>, year: { ro: "Tendință", en: "Trend", de: "Trend", fr: "Tendance" } as Record<Lang, string> },
           ].map(({ icon: Icon, title, desc, year }) => (
             <div key={L(title)} className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-50">

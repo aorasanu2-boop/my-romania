@@ -76,7 +76,7 @@ export function HotelCard({ h }: { h: Hotel }) {
         <div className="shrink-0 text-right">
           {h.booking_url && (
             <a href={h.booking_url} target="_blank" rel="noopener noreferrer"
-               className="mt-1.5 flex items-center gap-1 text-xs font-medium text-romania-red hover:underline"
+               className="flex items-center gap-1 text-xs font-medium text-romania-red hover:underline"
                onClick={e => e.stopPropagation()}>
               Book <ExternalLink className="h-3 w-3" />
             </a>
@@ -151,8 +151,9 @@ export function ProductCard({ p }: { p: LocalProduct }) {
           <h3 className="display mt-1.5 text-lg font-semibold text-white tracking-tightish">{tx(p.name, lang)}</h3>
         </div>
       </div>
-      <div className="flex flex-1 items-center p-4">
-        <p className="text-sm leading-relaxed text-ink-600 line-clamp-2">{tx(p.short_desc, lang)}</p>
+      <div className="flex flex-1 flex-col gap-1 p-4">
+        <p className="text-sm leading-relaxed text-ink-600 line-clamp-3">{tx(p.short_desc, lang)}</p>
+        {p.region && <p className="flex items-center gap-1 text-xs text-ink-500"><MapPin className="h-3 w-3" />{p.region}</p>}
       </div>
     </div>
   );

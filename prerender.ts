@@ -28,7 +28,7 @@ const STATIC_ROUTES: RouteMeta[] = [
   { path: "/experiences/castles", title: "Castles of Romania | Transylvanian Fortresses & Royal Palaces", description: "Explore Romania's most magnificent castles — Bran, Peles, Corvin and more Transylvanian fortresses and royal residences.", robots: "index, follow" },
   { path: "/experiences/ski", title: "Ski Resorts in Romania | Carpathian Winter Sports & Mountain Slopes", description: "Discover Romania's top ski resorts in the Carpathian Mountains — Predeal, Poiana Brasov, Sinaia, Busteni and more.", robots: "index, follow" },
   { path: "/experiences/beaches", title: "Black Sea Beaches in Romania | Mamaia, Vama Veche & Coastal Resorts", description: "Explore Romania's Black Sea coast — sun-kissed beaches at Mamaia, Vama Veche, Eforie and the Romanian riviera.", robots: "index, follow" },
-  { path: "/experiences/unesco", title: "UNESCO World Heritage Sites in Romania | Painted Churches, Fortresses & Delta", description: "Discover Romania's 9 UNESCO World Heritage sites — painted churches of Bucovina, Danube Delta, Sighisoara and more.", robots: "index, follow" },
+  { path: "/experiences/unesco", title: "UNESCO World Heritage Sites in Romania | Painted Churches, Fortresses & Delta", description: "Discover Romania's 10 UNESCO World Heritage sites — painted churches of Bucovina, Danube Delta, Sighisoara and more.", robots: "index, follow" },
   { path: "/gastronomy", title: "Romanian Food & Wine | Traditional Dishes, Regions & Travel Guide", description: "Taste Romania through traditional dishes, local ingredients and indigenous wines, from sarmale and mamaliga to regional specialties.", robots: "index, follow" },
   { path: "/tools", title: "Romania Travel Tools | Currency, Transport, Weather & Useful Information", description: "Prepare for travel in Romania with practical tools and information about currency, transport, weather, emergencies and local travel.", robots: "index, follow" },
   { path: "/hotels", title: "Hotels in Romania | Places to Stay Near Top Destinations", description: "Find places to stay in Romania near castles, mountain resorts, cities, beaches and other popular travel destinations.", robots: "index, follow" },
@@ -40,6 +40,7 @@ const STATIC_ROUTES: RouteMeta[] = [
   { path: "/sources", title: "Sources & References | My Romania", description: "Review the sources and references used for My Romania destination, trail, and cultural content.", robots: "index, follow" },
   { path: "/editorial-policy", title: "Editorial Policy | My Romania", description: "Learn how My Romania creates, reviews, sources, and corrects its independent travel content.", robots: "index, follow" },
   { path: "/affiliate-disclosure", title: "Affiliate Disclosure | My Romania", description: "How My Romania earns commission through GetYourGuide affiliate links and widgets, and how that affects the content on this site.", robots: "index, follow" },
+  { path: "/privacy-policy", title: "Privacy & Cookies Policy | My Romania", description: "What personal data My Romania collects, why, which third-party services the site uses, and how to exercise your rights under the GDPR.", robots: "index, follow" },
   { path: "/blog", title: "Romania Travel Blog | Guides, Tips & Stories | My Romania", description: "Travel guides, tips and stories about Romania — from Brașov and Transylvania to the Black Sea coast, with practical advice for every visitor.", robots: "index, follow" },
   { path: "/blog/things-to-do-in-brasov", title: "Top 10 Things to Do in Brașov, Romania (2026 Guide) | My Romania", description: "The best things to do in Brașov: the Black Church, Rope Street, Tâmpa Mountain, Bran Castle and more, plus tips on getting there and when to go.", robots: "index, follow" },
 ];
@@ -100,7 +101,7 @@ const BLOG_ARTICLE_CONTENT = `<section>
 <li>Respect the bears. Brown bears live in the forests around Brașov and are sometimes seen near the edge of the city. Keep your distance and never feed them.</li>
 <li>Try the local food. Order sarmale, a sour soup (ciorbă) and papanași for dessert.</li>
 </ol>
-<p>Plan the rest of your trip with our <a href="/restaurants/">Restaurants page</a>, our <a href="/experiences/castles/">Castles guide</a> and our free <a href="/itinerary/">AI Itinerary planner</a>.</p>
+<p>Plan the rest of your trip with our <a href="/restaurants/">Restaurants page</a>, our <a href="/experiences/castles/">Castles guide</a> and our free <a href="/itinerary/">itinerary planner</a>.</p>
 </section>`;
 
 const BLOG_LIST_CONTENT = `<section>
@@ -115,7 +116,7 @@ const HOME_CONTENT = `<section>
 <h2>Explore the Carpathians</h2>
 <p>Hike 2,500m peaks, wild ridges above the clouds, and landscapes untouched for centuries.</p>
 <h2>Castles of Transylvania</h2>
-<p>Bran, Peles, Corvin — royal fortresses that defined a civilization.</p>
+<p>Bran, Peleș, Corvin — royal fortresses that defined a civilization.</p>
 <h2>The Danube Delta</h2>
 <p>A UNESCO World Heritage Site — 300+ bird species, ancient forest channels and pristine nature.</p>
 <h2>Black Sea Riviera</h2>
@@ -124,7 +125,7 @@ const HOME_CONTENT = `<section>
 <section>
 <h2>Explore by Category</h2>
 <ul>
-<li><h3>AI Itinerary</h3><p>Personalized day-by-day trip plans</p></li>
+<li><h3>Trip Planner</h3><p>Day-by-day trip plans</p></li>
 <li><h3>Routes</h3><p>Hiking, cycling and ski adventures</p></li>
 <li><h3>UNESCO Sites</h3><p>World heritage wonders</p></li>
 <li><h3>Interactive Map</h3><p>All 8 regions at a glance</p></li>
@@ -135,7 +136,7 @@ const HOME_CONTENT = `<section>
 <section>
 <h2>Editor's Highlights</h2>
 <ul>
-<li><h3>Via Transilvanica</h3><p>800km trail through the heart of Romania</p></li>
+<li><h3>Via Transilvanica</h3><p>A trail of about 1,400 km, from Putna to Drobeta-Turnu Severin</p></li>
 <li><h3>Painted Churches of Bucovina</h3><p>UNESCO World Heritage since 1993</p></li>
 <li><h3>Predeal and Poiana Brasov</h3><p>Ski Resorts, Bucegi and Postavaru Mountains</p></li>
 <li><h3>Danube Delta</h3><p>UNESCO, 300+ bird species, Europe's second-largest delta</p></li>
@@ -149,8 +150,8 @@ const HOME_CONTENT = `<section>
 <p>A pristine mountain valley with crystal-clear waters, cascading streams, and dense forests. Home to deer, bears, and golden eagles — ideal for hiking and wildlife watching.</p>
 </section>
 <section>
-<h2>Your Perfect Romania Trip, Generated in Seconds</h2>
-<p>Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our AI crafts a personalized itinerary just for you.</p>
+<h2>Plan Your Romania Trip</h2>
+<p>Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our planner suggests a day-by-day itinerary.</p>
 </section>
 <section>
 <h2>8 Historic Regions</h2>

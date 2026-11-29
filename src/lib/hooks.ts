@@ -136,7 +136,10 @@ export function useReviews(destinationId: string): [Review[] | null, boolean] {
 
 export function useEvents(): [EventItem[] | null, boolean, string | null] {
   const [data, loading, error] = useQuery<EventItem>("events", () => fetchFromEdge<EventItem>("events"));
-  return [data, loading, error];
+  // Hide events that have already ended.
+  const today = new Date().toISOString().slice(0, 10);
+  const upcoming = data ? data.filter((e) => (e.end_date ?? e.start_date) >= today) : data;
+  return [upcoming, loading, error];
 }
 
 export function useProducts(): [LocalProduct[] | null, boolean, string | null] {

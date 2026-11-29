@@ -22,7 +22,7 @@ const POINTS = [
   {
     icon: Scale,
     title: "Independent content",
-    desc: "Commissions never change the places we recommend, our descriptions, or our ratings. Our editorial decisions are made independently, as described in our Editorial Policy.",
+    desc: "Commissions never change the places we recommend, or our descriptions. Our editorial decisions are made independently, as described in our Editorial Policy.",
   },
 ];
 

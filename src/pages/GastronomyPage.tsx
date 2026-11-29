@@ -140,7 +140,7 @@ export function GastronomyPage() {
                   <div className="relative h-52 overflow-hidden">
                     <img src={dish.img} alt={dish.name} className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                    <div className="absolute bottom-3 left-3">
+                    <div className="absolute bottom-3 left-3 flex items-center gap-2">
                       <span className="rounded-full bg-amber-500 px-2.5 py-0.5 text-xs font-semibold text-white">{dish.category}</span>
                     </div>
                   </div>
