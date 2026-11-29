@@ -1,21 +1,10 @@
-import { Star, MapPin, Calendar, Heart, ExternalLink } from "lucide-react";
+import { MapPin, Calendar, Heart, ExternalLink } from "lucide-react";
 import { useApp } from "../lib/store";
 import { Link } from "../lib/router";
 import { tx, tc, formatDate } from "../lib/format";
 import { theme } from "../components/Visual";
 import { Visual } from "../components/Visual";
 import type { Destination, Hotel, Restaurant, EventItem, LocalProduct } from "../lib/types";
-
-function Stars({ rating }: { rating: number }) {
-  return (
-    <div className="flex items-center gap-0.5">
-      {[1, 2, 3, 4, 5].map((i) => (
-        <Star key={i} className={`h-3 w-3 ${i <= Math.round(rating) ? "fill-gold-400 text-gold-400" : "text-ink-300"}`} />
-      ))}
-      <span className="ml-1 text-xs font-semibold text-ink-700">{Number(rating).toFixed(1)}</span>
-    </div>
-  );
-}
 
 const CATEGORY_THEMES: Record<string, string> = {
   "castle": "castle", "ski-resort": "mountain", "beach": "seaside",
@@ -52,8 +41,7 @@ export function DestinationCard({ d }: { d: Destination }) {
       </div>
       <div className="flex flex-1 flex-col gap-3 p-4">
         <p className="text-sm leading-relaxed text-ink-600 line-clamp-2">{d.description}</p>
-        <div className="mt-auto flex items-center justify-between">
-          <Stars rating={d.rating} />
+        <div className="mt-auto flex items-center justify-end">
           <span className="text-xs font-medium text-romania-red group-hover:underline">{tc("explore", lang)} →</span>
         </div>
       </div>
@@ -86,7 +74,6 @@ export function HotelCard({ h }: { h: Hotel }) {
       <div className="flex flex-1 items-center justify-between gap-3 p-4">
         <p className="text-sm leading-relaxed text-ink-600 line-clamp-2 flex-1">{h.description ?? "A quality hotel in Romania."}</p>
         <div className="shrink-0 text-right">
-          <Stars rating={h.rating} />
           {h.booking_url && (
             <a href={h.booking_url} target="_blank" rel="noopener noreferrer"
                className="mt-1.5 flex items-center gap-1 text-xs font-medium text-romania-red hover:underline"
@@ -118,7 +105,6 @@ export function RestaurantCard({ r }: { r: Restaurant }) {
       </div>
       <div className="flex flex-1 items-center justify-between gap-3 p-4">
         <p className="text-sm leading-relaxed text-ink-600 line-clamp-2 flex-1">{r.description ?? "A fine Romanian dining experience."}</p>
-        <Stars rating={r.rating} />
       </div>
     </div>
   );
@@ -131,7 +117,7 @@ export function EventCard({ e }: { e: EventItem }) {
       ? `${formatDate(e.start_date, lang)} – ${formatDate(e.end_date, lang)}`
       : formatDate(e.start_date, lang);
   return (
-    <Link to={{ name: "destination", slug: e.slug }} className={CARD}>
+    <div className={CARD}>
       <div className="relative aspect-[5/3] overflow-hidden">
         <Visual themeKey={e.image_theme} className="h-full w-full transition-transform duration-700 group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
@@ -149,14 +135,14 @@ export function EventCard({ e }: { e: EventItem }) {
         <p className="text-sm font-medium text-ink-700 line-clamp-1">{tx(e.short_desc, lang)}</p>
         <p className="text-sm leading-relaxed text-ink-600 line-clamp-3">{tx(e.description, lang)}</p>
       </div>
-    </Link>
+    </div>
   );
 }
 
 export function ProductCard({ p }: { p: LocalProduct }) {
   const { lang } = useApp();
   return (
-    <Link to={{ name: "destination", slug: p.slug }} className={CARD}>
+    <div className={CARD}>
       <div className="relative aspect-square overflow-hidden">
         <Visual themeKey={p.image_theme} className="h-full w-full transition-transform duration-700 group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
@@ -165,11 +151,10 @@ export function ProductCard({ p }: { p: LocalProduct }) {
           <h3 className="display mt-1.5 text-lg font-semibold text-white tracking-tightish">{tx(p.name, lang)}</h3>
         </div>
       </div>
-      <div className="flex flex-1 items-center justify-between p-4">
-        <p className="text-sm leading-relaxed text-ink-600 line-clamp-2 pr-3">{tx(p.short_desc, lang)}</p>
-        <p className="text-base font-bold text-romania-red">€{p.price}</p>
+      <div className="flex flex-1 items-center p-4">
+        <p className="text-sm leading-relaxed text-ink-600 line-clamp-2">{tx(p.short_desc, lang)}</p>
       </div>
-    </Link>
+    </div>
   );
 }
 

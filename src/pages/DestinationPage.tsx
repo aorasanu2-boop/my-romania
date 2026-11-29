@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, useCallback } from "react";
-import { ArrowLeft, Star, MapPin, X, ChevronLeft, ChevronRight, Camera } from "lucide-react";
+import { ArrowLeft, MapPin, X, ChevronLeft, ChevronRight, Camera } from "lucide-react";
 import { useApp } from "../lib/store";
 import { Link } from "../lib/router";
 import { t } from "../lib/i18n";
@@ -214,12 +214,6 @@ export function DestinationPage({ slug }: { slug: string }) {
             </div>
             <h1 className="display mt-3 text-4xl font-semibold leading-tight text-white sm:text-5xl tracking-tighter2">{name}</h1>
             <p className="mt-2 max-w-xl text-white/85">{shortDesc}</p>
-            {rating > 0 && (
-              <div className="mt-4 flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 backdrop-blur w-fit">
-                <Star className="h-4 w-4 fill-gold-400 text-gold-400" />
-                <span className="text-sm font-semibold text-white">{rating.toFixed(1)}</span>
-              </div>
-            )}
           </div>
         </div>
       </div>
@@ -232,7 +226,9 @@ export function DestinationPage({ slug }: { slug: string }) {
 
             {SLUG_GALLERIES[slug] && <PhotoGallery images={SLUG_GALLERIES[slug]} name={name} />}
 
-            <TourBookingSection query={name} lang={lang} />
+            {kind !== "event" && kind !== "local_product" && (
+              <TourBookingSection query={name} lang={lang} slug={slug} />
+            )}
 
             <section aria-labelledby="related-places-heading" className="mt-8 border-t border-ink-200 pt-6">
               <h2 id="related-places-heading" className="text-xl font-semibold text-ink-900">Explore more places in Romania</h2>

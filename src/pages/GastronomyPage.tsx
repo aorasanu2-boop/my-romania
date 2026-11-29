@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Utensils, Wine, ShoppingBag, Star, ArrowRight } from "lucide-react";
+import { Utensils, Wine, ShoppingBag, ArrowRight } from "lucide-react";
 import { Link } from "../lib/router";
 import { InternalLinks } from "../components/InternalLinks";
 
@@ -140,11 +140,8 @@ export function GastronomyPage() {
                   <div className="relative h-52 overflow-hidden">
                     <img src={dish.img} alt={dish.name} className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                    <div className="absolute bottom-3 left-3 flex items-center gap-2">
+                    <div className="absolute bottom-3 left-3">
                       <span className="rounded-full bg-amber-500 px-2.5 py-0.5 text-xs font-semibold text-white">{dish.category}</span>
-                      <span className="flex items-center gap-1 rounded-full bg-black/40 px-2.5 py-0.5 text-xs text-amber-300 backdrop-blur font-semibold">
-                        <Star className="h-3 w-3 fill-current" /> {dish.rating}
-                      </span>
                     </div>
                   </div>
                   <div className="p-5">

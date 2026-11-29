@@ -8,6 +8,8 @@ import { InternalLinks } from "../components/InternalLinks";
 export function EventsPage() {
   const { lang } = useApp();
   const [data, loading, error] = useEvents();
+  const today = new Date().toISOString().slice(0, 10);
+  const upcoming = data?.filter((e) => !e.end_date || e.end_date >= today) ?? [];
 
   return (
     <div className="bg-ink-50 pt-16">
@@ -45,9 +47,9 @@ export function EventsPage() {
             <p className="text-lg font-medium text-ink-700">{t("no_results", lang)}</p>
             <p className="max-w-md text-sm text-ink-500">{error}</p>
           </div>
-        ) : data && data.length > 0 ? (
+        ) : upcoming.length > 0 ? (
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {data.map((e) => <EventCard key={e.id} e={e} />)}
+            {upcoming.map((e) => <EventCard key={e.id} e={e} />)}
           </div>
         ) : (
           <div className="flex flex-col items-center justify-center gap-3 py-20 text-center">

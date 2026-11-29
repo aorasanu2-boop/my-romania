@@ -74,7 +74,7 @@ const HOME_TEXT = {
   discover_prahova: { ro: "Descoperă Prahova", en: "Discover Prahova", de: "Entdecke Prahova", fr: "Découvrir Prahova" } as Record<Lang, string>,
   prahova_sub: { ro: "Dincolo de aglomerata Vale a Prahovei, două destinații nealterate te așteaptă — un baraj de munte și o vale sălbatică.", en: "Beyond the busy Prahova Valley, two pristine destinations await — a mountain dam and a wild river valley.", de: "Jenseits des belebten Prahova-Tals warten zwei unberührte Ziele — ein Staudamm und ein wildes Flusstal.", fr: "Au-delà de la vallée animée de Prahova, deux destinations intactes vous attendent — un barrage de montagne et une vallée sauvage." } as Record<Lang, string>,
   ai_title: { ro: "Călătoria ta perfectă în România, generată în câteva secunde", en: "Your Perfect Romania Trip, Generated in Seconds", de: "Deine perfekte Rumänienreise, in Sekunden generiert", fr: "Votre voyage parfait en Roumanie, généré en quelques secondes" } as Record<Lang, string>,
-  ai_desc: { ro: "Spune-ne interesele tale — munți, castele, vin, cultură — și câte zile ai. AI-ul nostru îți creează un itinerariu personalizat.", en: "Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our AI crafts a personalized itinerary just for you.", de: "Sag uns deine Interessen — Berge, Burgen, Wein, Kultur — und wie viele Tage du hast. Unsere KI erstellt eine personalisierte Reiseroute.", fr: "Dites-nous vos centres d'intérêt — montagnes, châteaux, vin, culture — et combien de jours vous avez. Notre IA crée un itinéraire personnalisé." } as Record<Lang, string>,
+  ai_desc: { ro: "Spune-ne interesele tale — munți, castele, vin, cultură — și câte zile ai. Planificatorul nostru îți sugerează un itinerariu personalizat.", en: "Tell us your interests — mountains, castles, wine, culture — and how many days you have. Our planner suggests a personalized itinerary just for you.", de: "Sag uns deine Interessen — Berge, Burgen, Wein, Kultur — und wie viele Tage du hast. Unser Planer schlägt eine personalisierte Reiseroute vor.", fr: "Dites-nous vos centres d'intérêt — montagnes, châteaux, vin, culture — et combien de jours vous avez. Notre planificateur suggère un itinéraire personnalisé." } as Record<Lang, string>,
   ai_generate: { ro: "Generează itinerariu", en: "Generate My Itinerary", de: "Reiseroute erstellen", fr: "Générer l'itinéraire" } as Record<Lang, string>,
   sample_5day: { ro: "Exemplu itinerariu 5 zile", en: "Sample 5-Day Itinerary", de: "Beispiel 5-Tage-Reise", fr: "Exemple d'itinéraire 5 jours" } as Record<Lang, string>,
   regions_label: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string>,
@@ -180,11 +180,7 @@ export function HomePage() {
               <div className="h-8 w-px bg-white/20 shrink-0" />
               <StatBadge n="8" label={L(HOME_TEXT.historic_regions)} />
               <div className="h-8 w-px bg-white/20 shrink-0" />
-              <StatBadge n="9" label={L(HOME_TEXT.unesco_sites)} />
-              <div className="h-8 w-px bg-white/20 shrink-0" />
-              <StatBadge n="160+" label={L(HOME_TEXT.hiking_trails)} />
-              <div className="h-8 w-px bg-white/20 shrink-0 hidden sm:block" />
-              <StatBadge n="4" label={L(HOME_TEXT.ski_resorts)} />
+              <StatBadge n="10" label={L(HOME_TEXT.unesco_sites)} />
             </div>
           </div>
         </div>
@@ -254,10 +250,6 @@ export function HomePage() {
                       <h3 className="font-semibold text-slate-900 leading-tight group-hover:text-blue-700 transition-colors">{pick.title}</h3>
                       <p className="mt-1 text-xs text-slate-500">{L(pick.subtitle)}</p>
                     </div>
-                    <div className="flex items-center gap-1 shrink-0">
-                      <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                      <span className="text-xs font-semibold text-slate-700">{pick.rating}</span>
-                    </div>
                   </div>
                 </div>
               </Link>
@@ -293,12 +285,8 @@ export function HomePage() {
                   </div>
                   <h3 className="display text-2xl font-bold text-white tracking-tight">{d.name}</h3>
                   <p className="mt-2 text-sm text-white/80 line-clamp-2 leading-relaxed">{L(d.desc)}</p>
-                  <div className="mt-3 flex items-center gap-2">
-                    <div className="flex items-center gap-1">
-                      <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                      <span className="text-xs font-semibold text-white">{d.rating}</span>
-                    </div>
-                    <span className="ml-auto flex items-center gap-1 text-xs font-semibold text-emerald-300 group-hover:text-emerald-200">
+                  <div className="mt-3 flex items-center justify-end">
+                    <span className="flex items-center gap-1 text-xs font-semibold text-emerald-300 group-hover:text-emerald-200">
                       {L(HOME_TEXT.explore_label)} <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </span>
                   </div>
@@ -320,7 +308,7 @@ export function HomePage() {
           <div className="relative z-10 grid gap-8 lg:grid-cols-2 items-center">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3 py-1.5 text-xs font-medium text-blue-300 mb-5">
-                <Sparkles className="h-3.5 w-3.5" /> Powered by AI
+                <Sparkles className="h-3.5 w-3.5" /> Smart trip planner
               </div>
               <h2 className="display text-3xl font-bold text-white tracking-tight sm:text-4xl">
                 {L(HOME_TEXT.ai_title)}
@@ -387,9 +375,9 @@ export function HomePage() {
       <section className="mx-auto max-w-screen-xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-6 sm:grid-cols-3">
           {[
-            { icon: Globe, title: { ro: "9 Situri UNESCO", en: "9 UNESCO Sites", de: "9 UNESCO-Stätten", fr: "9 Sites UNESCO" } as Record<Lang, string>, desc: { ro: "Locuri din patrimoniul mondial peisaje și culturi diverse", en: "World Heritage sites across diverse landscapes and cultures", de: "Welterbe-Stätten in vielfältigen Landschaften und Kulturen", fr: "Sites du patrimoine mondial dans des paysages et cultures divers" } as Record<Lang, string>, year: { ro: "Patrimoniu", en: "Heritage", de: "Kulturerbe", fr: "Patrimoine" } as Record<Lang, string> },
-            { icon: Mountain, title: { ro: "Munții Carpați", en: "Carpathian Mountains", de: "Karpaten", fr: "Monts Carpates" } as Record<Lang, string>, desc: { ro: "Cel mai mare lanț muntos din România, acoperind 40% din țară", en: "The largest mountain range in Romania, spanning 40% of the country", de: "Das größte Gebirge Rumäniens, 40% des Landes bedeckend", fr: "La plus grande chaîne de montagnes de Roumanie, couvrant 40% du pays" } as Record<Lang, string>, year: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string> },
-            { icon: Users, title: { ro: "Turism în creștere", en: "Growing Tourism", de: "Wachsender Tourismus", fr: "Tourisme en croissance" } as Record<Lang, string>, desc: { ro: "România primește tot mai mulți vizitatori internaționali în fiecare an", en: "Romania welcomes more international visitors each year", de: "Rumänien begrüßt jedes Jahr mehr internationale Besucher", fr: "La Roumanie accueille chaque année plus de visiteurs internationaux" } as Record<Lang, string>, year: { ro: "Tendință", en: "Trend", de: "Trend", fr: "Tendance" } as Record<Lang, string> },
+            { icon: Globe, title: { ro: "10 Situri UNESCO", en: "10 UNESCO Sites", de: "10 UNESCO-Stätten", fr: "10 Sites UNESCO" } as Record<Lang, string>, desc: { ro: "Locuri din patrimoniul mondial — peisaje și culturi diverse", en: "World Heritage sites across diverse landscapes and cultures", de: "Welterbe-Stätten in vielfältigen Landschaften und Kulturen", fr: "Sites du patrimoine mondial dans des paysages et cultures divers" } as Record<Lang, string>, year: { ro: "Patrimoniu", en: "Heritage", de: "Kulturerbe", fr: "Patrimoine" } as Record<Lang, string> },
+            { icon: Mountain, title: { ro: "Munții Carpați", en: "Carpathian Mountains", de: "Karpaten", fr: "Monts Carpates" } as Record<Lang, string>, desc: { ro: "Cel mai mare lanț muntos din România", en: "The largest mountain range in Romania", de: "Das größte Gebirge Rumäniens", fr: "La plus grande chaîne de montagnes de Roumanie" } as Record<Lang, string>, year: { ro: "Geografie", en: "Geography", de: "Geografie", fr: "Géographie" } as Record<Lang, string> },
+            { icon: Users, title: { ro: "Turism în creștere", en: "Growing Tourism", de: "Wachsender Tourismus", fr: "Tourisme en croissance" } as Record<Lang, string>, desc: { ro: "Destinații din ce în ce mai căutate de călătorii internaționali", en: "An increasingly sought-after destination for international travelers", de: "Ein zunehmend beliebtes Ziel für internationale Reisende", fr: "Une destination de plus en plus prisée des voyageurs internationaux" } as Record<Lang, string>, year: { ro: "Tendință", en: "Trend", de: "Trend", fr: "Tendance" } as Record<Lang, string> },
           ].map(({ icon: Icon, title, desc, year }) => (
             <div key={L(title)} className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-50">
