@@ -79,7 +79,7 @@ export function BlogArticlePage({ slug }: { slug: string }) {
         description: L(article.metaDescription),
         image: `https://discovermyromania.ro${article.ogImage}`,
         datePublished: article.publishedAt,
-        author: { "@type": "Organization", name: article.author },
+        author: { "@type": "Person", name: article.author, url: "https://discovermyromania.ro/about/" },
         publisher: { "@type": "Organization", name: "My Romania", url: "https://discovermyromania.ro" },
         mainEntityOfPage: `https://discovermyromania.ro/blog/${article.slug}/`,
       },
@@ -116,6 +116,7 @@ export function BlogArticlePage({ slug }: { slug: string }) {
           <span className="rounded-full bg-amber-400 px-2.5 py-1 text-xs font-bold text-amber-900">{L(article.category)}</span>
           <h1 className="display mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl tracking-tight">{L(article.title)}</h1>
           <div className="mt-4 flex items-center gap-4 text-sm text-white/70">
+            <span className="flex items-center gap-1.5">By {article.author}</span>
             <span className="flex items-center gap-1.5"><Calendar className="h-4 w-4" /> {new Date(article.publishedAt).toLocaleDateString(lang === "ro" ? "ro-RO" : "en-GB", { day: "numeric", month: "long", year: "numeric" })}</span>
             <span className="flex items-center gap-1.5"><Clock className="h-4 w-4" /> {article.readTime}</span>
           </div>

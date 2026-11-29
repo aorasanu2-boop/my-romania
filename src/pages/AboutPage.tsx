@@ -34,7 +34,7 @@ export function AboutPage() {
         <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
           <h2 className="display text-2xl font-bold text-slate-900 mb-4">What We Are</h2>
           <p className="text-slate-600 leading-relaxed">
-            My Romania is an independent travel guide. We are not a government agency, tourism board, or official representative of Romania. It is a project made by Romania enthusiasts who want to make it easier for people to explore this beautiful country.
+            My Romania is an independent travel guide. We are not a government agency, tourism board, or official representative of Romania. It was founded and is run by Adrian-Nicolae Orășanu, a Romania enthusiast who wants to make it easier for people to explore this beautiful country.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
             Our guides cover destinations across all of Romania's historic regions — from the Carpathian Mountains and Transylvanian castles to the Danube Delta and the Black Sea coast. We also feature practical travel tools, hiking and cycling routes, and a marketplace for local products.

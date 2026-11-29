@@ -44,7 +44,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       de: "Reiseführer",
       fr: "Guide de voyage",
     },
-    author: "My Romania",
+    author: "Adrian-Nicolae Orășanu",
     content: {
       en: [
         { type: "heading", text: "Why visit Brașov" },
